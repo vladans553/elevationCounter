@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <!-- Ključno za mobilne -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    
+    <!-- Osnovni SEO -->
+    <title>Elevation Finder - Find Altitude of Any Place Instantly</title>
+    <meta name="description" content="Quickly find the elevation and altitude of any city, mountain, or village worldwide. Simple, fast, and accurate data.">
+    <meta name="keywords" content="elevation finder, altitude, altitude map, height above sea level, find elevation">
+    <meta name="author" content="Vladan S">
+    <meta name="robots" content="index, follow">
+
+    <!-- Mobilna optimizacija: Boja adresne trake u pretraživaču -->
+    <meta name="theme-color" content="#4facfe">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+
+    <meta property="og:title" content="Elevation Finder - Accurate Altitude Data">
+    <meta property="og:description" content="Discover the height above sea level for any location on Earth instantly.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://tvoj-sajt.com"> <!-- Ovde ćeš staviti link kad objaviš -->
+
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <h1 class="logo">Elevation Finder</h1>
+        <nav class="nav-buttons">
+            <a href="about.html" class="nav-link-btn">About</a>
+            <a href="privacy.html" class="nav-link-btn">Privacy Policy</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <div class="card">
+            <h2>Find elevation of any place</h2>
+            
+           <input 
+                type="text" 
+                id="locationInput" 
+                placeholder="Enter city, village or place..." 
+                autocomplete="off"
+                spellcheck="false"
+            >
+            
+            <div class="buttons">
+                <button id="submitBtn">Search</button>
+                <button id="clearBtn">Clear</button>
+            </div>
+
+            
+            <div id="resultsList"></div>
+
+            <div class="result-box">
+                <p>Elevation result</p>
+                <h2 id="meters">-- m</h2>
+                <h2 id="feet">-- ft</h2>
+            </div>
+        </div>
+    </main>
+
+    
+    <footer style="text-align: center; margin-top: 20px; color: white; font-size: 0.8rem; opacity: 0.8; padding-bottom: 20px;">
+        Data provided by © OpenStreetMap contributors and Open-Meteo
+    </footer>
+
+    
+    <script src="script.js"></script>
+</body>
+</html>
